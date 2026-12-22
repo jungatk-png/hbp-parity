@@ -1,0 +1,15 @@
+Kim, T.-K. (1998). Improved Multi-Perceptron Structure and BP Algorithms to Increase the Speed of Convergence. Master's thesis, Pusan National University, Department of Electronics Engineering. In Korean, English abstract.|
+Glorot, X., & Bengio, Y. (2010). Understanding the difficulty of training deep feedforward neural networks. AISTATS, PMLR 9, 249–256.|https://proceedings.mlr.press/v9/glorot10a.html
+Krogh, A., & Hertz, J. A. (1991). A simple weight decay can improve generalization. Advances in Neural Information Processing Systems 4.|https://proceedings.neurips.cc/paper/1991/file/8eefcfdf5990e441f0fb6f3fad709e21-Paper.pdf
+Ash, J. T., & Adams, R. P. (2020). On warm-starting neural network training. Advances in Neural Information Processing Systems 33.|https://lips.cs.princeton.edu/pdfs/ash2020warm.pdf
+Liu, Z., Michaud, E. J., & Tegmark, M. (2023). Omnigrok: Grokking beyond algorithmic data. ICLR.|https://arxiv.org/abs/2210.01117
+Lyu, K., Jin, J., Li, Z., Du, S. S., Lee, J. D., & Hu, W. (2023). Dichotomy of early and late phase implicit biases can provably induce grokking. arXiv:2311.18817.|https://arxiv.org/abs/2311.18817
+Wales, D. J., & Doye, J. P. K. (1997). Global optimization by basin-hopping and the lowest energy structures of Lennard-Jones clusters containing up to 110 atoms. J. Phys. Chem. A 101, 5111–5116.|https://doi.org/10.1021/jp970984n
+Becker, O. M., & Karplus, M. (1997). The topology of multidimensional potential energy surfaces: Theory and application to peptide structure and kinetics. J. Chem. Phys. 106, 1495–1517.|https://aiichironakano.github.io/cs653/Becker-DisconGraph-JCP97.pdf
+Mehta, D., Zhao, X., Bernal, E. A., & Wales, D. J. (2018). Loss surface of XOR artificial neural networks. Physical Review E 97, 052307.|https://doi.org/10.1103/PhysRevE.97.052307
+Hochreiter, S., & Schmidhuber, J. (1997). Flat minima. Neural Computation 9, 1–42.|https://pubmed.ncbi.nlm.nih.gov/9117894/
+Draxler, F., Veschgini, K., Salmhofer, M., & Hamprecht, F. (2018). Essentially no barriers in neural network energy landscape. ICML, PMLR 80, 1309–1318.|https://proceedings.mlr.press/v80/draxler18a.html
+Dinh, L., Pascanu, R., Bengio, S., & Bengio, Y. (2017). Sharp minima can generalize for deep nets. ICML, PMLR 70, 1019–1028.|https://proceedings.mlr.press/v70/dinh17b.html
+Wilson, E. B. (1927). Probable inference, the law of succession, and statistical inference. JASA 22, 209–212.|https://doi.org/10.2307/2276774
+McNemar, Q. (1947). Note on the sampling error of the difference between correlated proportions or percentages. Psychometrika 12, 153–157.|https://doi.org/10.1007/BF02295996
+Efron, B., & Tibshirani, R. J. (1993). An Introduction to the Bootstrap. Chapman & Hall.|https://doi.org/10.1007/978-1-4899-4541-9

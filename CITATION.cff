@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this research software and the archived version used."
+title: "Big Hopping: Hopping Backpropagation code and parity experiments"
+type: software
+authors:
+  - family-names: Kim
+    given-names: Tae-Kyoung
+version: 1.0.0
+keywords:
+  - backpropagation
+  - optimization
+  - parity learning
+  - neural networks
+repository-code: "https://github.com/jungatk-png/hbp-parity"
