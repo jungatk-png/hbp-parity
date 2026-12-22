@@ -30,3 +30,9 @@ S1–S7 use experiments/E1_factorial through E5_frozen and the archived summary 
 
 ## Figures
 Run python figures.py in this directory with the listed requirements and Windows fonts. Figures 2 and 3 are conceptual, not measurements. Figure 6 uses the paired counts tabulated in Table 4. Other curves are rendered from recorded series. OpenAI Codex assisted with the experimental code, analyses, and figure scripts. No new trials are needed to compile the paper.
+
+## Licensing
+
+Tae-Kyoung Kim licenses the source code under the [MIT License](LICENSE-MIT.txt).
+The data and documentation are licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/).
+When reusing data or documentation, credit Tae-Kyoung Kim, link to the [repository](https://github.com/jungatk-png/hbp-parity) and license, and indicate any changes.
